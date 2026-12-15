@@ -135,6 +135,14 @@ header{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop
 
 .support-link{display:inline-block;background:#744506;color:#fff;padding:12px 22px;border-radius:4px;font-weight:bold;text-decoration:none}
 
-@media(max-width:640px){.original-banner{content:url("../../FORR/Images/BannerFORR-mobile.jpg?v=2");width:calc(100% - 24px)!important;height:auto!important}}
 
 
+
+/* Mobile header + banner: no stacked FORR logos */
+picture{display:contents}
+.brand-logo-mobile{display:none}
+@media(max-width:930px){
+ .brand-logo{display:none}
+ .brand-logo-mobile{display:block;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:0 2px 8px #0000001f}
+ header.scrolled .brand-logo-mobile{width:46px;height:46px}
+}

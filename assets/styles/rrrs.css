@@ -132,3 +132,12 @@ header{background:#fff!important;backdrop-filter:none!important;-webkit-backdrop
 .modern-newsletter form input[type=text],.rrrs-sidebar form input[type=text],.modern-newsletter form input[type=email],.rrrs-sidebar form input[type=email]{font-size:15px!important;width:100%!important;box-sizing:border-box}
 .modern-newsletter form input:not([type=submit]):not([type=hidden]),.rrrs-sidebar form input:not([type=submit]):not([type=hidden]){width:100%!important;box-sizing:border-box;font-size:15px!important}
 
+
+/* Mobile header + banner: no stacked FORR logos */
+picture{display:contents}
+.brand-logo-mobile{display:none}
+@media(max-width:930px){
+ .brand-logo{display:none}
+ .brand-logo-mobile{display:block;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:0 2px 8px #0000001f}
+ header.scrolled .brand-logo-mobile{width:46px;height:46px}
+}
