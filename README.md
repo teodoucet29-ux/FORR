@@ -1,1 +1,1 @@
-# FORR
+This is the new website I made for the Friends of the Rossland Range (FORR), a volunteer-run charity that looks after the Rossland Range backcountry near Rossland, BC. The site is just plain HTML, CSS and a bit of JavaScript, so it runs for free on GitHub Pages. Huge thanks to FORR for letting me rebuild their website!
